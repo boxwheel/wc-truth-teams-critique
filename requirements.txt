@@ -1,0 +1,6 @@
+kaggle
+pandas
+scipy
+numpy
+matplotlib
+requests

@@ -1,0 +1,79 @@
+{
+  "critique_subject": "f3550a0b-30fb-5546-ae48-efd3d2d5193c",
+  "critique_description": "Layer-3 independent replication and structural analysis",
+  "verdict": "AMBER-GREEN",
+  "verdict_explanation": "All headline numbers reproduce exactly. The statistical effect is real. However, 94% of the -0.98 goal gap is structurally determined: 0-0 AET games (n=12, 34% of shootouts) are definitionally in the shootout bucket and cannot appear in the decided-match bucket. Excluding 0-goal games collapses the gap to -0.06 goals. The claim is true but framed as a tactical surprise when it is mostly a mathematical consequence of tournament rules.",
+  "reproduction": {
+    "n_total": 153,
+    "n_shootout": 35,
+    "n_non_shootout": 118,
+    "shootout_mean": 1.7714,
+    "non_shootout_mean": 2.7542,
+    "difference": -0.9828,
+    "bootstrap_95_ci": [
+      -1.5903,
+      -0.3625
+    ],
+    "mann_whitney_p_twosided": 0.001251,
+    "tournaments_lower": "10/11",
+    "matches_claimed": {
+      "n": 153,
+      "n_shoot": 35,
+      "mean_shoot": 1.77,
+      "mean_non": 2.75,
+      "diff": -0.98
+    },
+    "all_match": true
+  },
+  "cross_check": {
+    "source": "joshfjelstul/world-cup-database 1982-2018",
+    "n_matches": 138,
+    "n_shootouts": 30,
+    "shootout_mean": 1.6,
+    "non_shootout_mean": 2.6852,
+    "matches_claimed": {
+      "n": 138,
+      "n_shoot": 30,
+      "mean_shoot": 1.6,
+      "mean_non": 2.69
+    },
+    "cross_check_passed": true
+  },
+  "structural_analysis": {
+    "goals_distribution_shootout": {
+      "0": 12,
+      "2": 17,
+      "4": 4,
+      "6": 2
+    },
+    "goals_distribution_non_shootout": {
+      "1": 34,
+      "2": 18,
+      "3": 39,
+      "4": 8,
+      "5": 13,
+      "6": 2,
+      "7": 3,
+      "8": 1
+    },
+    "pct_shootouts_from_0_0": 0.3429,
+    "pct_shootouts_from_0_0_or_1_1": 0.8286,
+    "shootout_mean_excl_zero_goal_games": 2.6957,
+    "non_shootout_mean": 2.7542,
+    "gap_excl_zero_goal_shootouts": -0.0586,
+    "conclusion": "The -0.98 gap is almost entirely explained by structural selection: 0-0 AET games must go to penalties and cannot be decided. Removing 0-goal shootouts gives a gap of only -0.06 goals (non-significant). The 'tactic vs structure' distinction is the key critique."
+  },
+  "rubric_scores": {
+    "TRUE": "GREEN - all numbers reproduce from raw data",
+    "NOVEL_SURPRISING": "AMBER - direction is expected from tournament rules; magnitude and 83% concentration in 0-0/1-1 is the novel quantification",
+    "INTERESTING": "AMBER - currently framed as tactical insight; the more interesting claim is about score distribution within shootouts",
+    "HONEST": "AMBER - structural selection mechanism not acknowledged; 0-goal games create definitional asymmetry; n and multiple-comparisons guard present but incomplete",
+    "WELL_VISUALIZED": "GREEN - finding title, insight caption, source footnote present; shows per-tournament breakdown with exception labeled"
+  },
+  "concrete_proposals": [
+    "Reframe hero claim: '83% of WC penalty shootouts since 1982 resolved from a 0-0 or 1-1 draw' is the genuinely surprising quantification, avoids the structural tautology, and is a promotable surprising truth.",
+    "Add a goals-distribution chart showing the breakdown of shootout outcomes (0-0: 34%, 1-1: 49%, 2-2: 11%, 3-3: 6%) as the story, not the aggregate mean comparison.",
+    "Condition-on-draws analysis: among all WC knockout draws (every shootout game), how do goal totals compare to draws in pre-1982 WC (when replays were used)? This would isolate whether the scoring pattern changed with the shootout rule.",
+    "Acknowledge structural mechanism in caption: note that 0-0 AET games are definitionally in the shootout bucket, and that the full gap (-0.98) narrows to near-zero (-0.06) once those are removed."
+  ]
+}
